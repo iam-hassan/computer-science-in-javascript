@@ -55,12 +55,18 @@ function merge(left, right){
  * @return {Array} The sorted array.
  */
 function mergeSort(items){
-    if (items.length == 1) {
+
+    // Terminal condition - don't need to do anything for arrays with 0 or 1 items
+    if (items.length < 2) {
         return items;
     }
 
-    var work = [];
-    for (var i=0, len=items.length; i < len; i++){
+    var work = [],
+        i,
+        len;
+        
+        
+    for (i=0, len=items.length; i < len; i++){
         work.push([items[i]]);
     }
     work.push([]);  //in case of odd number of items
