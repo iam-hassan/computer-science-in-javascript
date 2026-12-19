@@ -1,3 +1,8 @@
+<!-- imported-from-upstream -->
+**Originally created by [@humanwhocodes](https://github.com/humanwhocodes) in [humanwhocodes/computer-science-in-javascript](https://github.com/humanwhocodes/computer-science-in-javascript).** Imported under the **MIT** license with the original commit history, license, and credits preserved.
+
+---
+
 # Computer Science in JavaScript
 
 by [Nicholas C. Zakas](https://humanwhocodes.com)
